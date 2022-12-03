@@ -1,4 +1,4 @@
-Currently as of version 4.3, you can use GET requests of diyHue for automation. For two-way sync, use diyHue.
+Currently as of version 4.3, you can use GET requests or diyHue for automation. For two-way sync, use diyHue.
 
 ## GET requests
 
